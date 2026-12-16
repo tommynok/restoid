@@ -1,13 +1,7 @@
 name: Auto-Tag Release
 
 on:
-  push:
-    branches:
-      - master
-      # Patch releases for an older minor once master has moved on to the next one.
-      - "release/**"
-    paths:
-      - "app/build.gradle.kts"
+  workflow_dispatch:
 
 permissions:
   contents: write

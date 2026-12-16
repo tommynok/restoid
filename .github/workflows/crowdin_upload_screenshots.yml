@@ -1,11 +1,6 @@
 name: Crowdin Upload Screenshots
 
 on:
-  push:
-    branches:
-      - master
-    paths:
-      - 'fastlane/metadata/android/en-US/images/phoneScreenshots/**'
   workflow_dispatch:
 
 concurrency:
