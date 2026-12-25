@@ -1,8 +1,6 @@
 name: F-Droid Stats
 
 on:
-  schedule:
-    - cron: '0 6 * * 4'
   workflow_dispatch:
     inputs:
       full_refresh:
