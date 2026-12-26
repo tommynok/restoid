@@ -1,3 +1,5 @@
+[English](README.md) | **Русский**
+
 # Restoid
 Комплексный шифрованный бэкап данных Android с дедупликацией на базе [`restic`](https://github.com/restic/restic/).
 

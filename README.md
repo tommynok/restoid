@@ -1,3 +1,5 @@
+**English** | [Русский](README.ru.md)
+
 # Restoid
 All-in-one encrypted, deduplicated Android data backup powered by [`restic`](https://github.com/restic/restic/).
 
